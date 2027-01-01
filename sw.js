@@ -1,7 +1,7 @@
 /* Keeps the app opening without a connection. Tasks are never cached here. FILES and BUILD are
    filled in by vite.config.ts. */
-const CACHE = 'focus-8ecc28353f86'
-const FILES = ["./","assets/index-XbW1q0SE.js","assets/WebApp-CxKy-BYI.js","assets/jsx-runtime-QtymfJMM.js","assets/WebApp-BXEhihFu.css","assets/inter-latin-wght-normal-mZ-sDnym.woff2","apple-touch-icon.png","favicon.svg","icon-192.png","icon-512.png","manifest.webmanifest"]
+const CACHE = 'focus-f2cbe11cb3d4'
+const FILES = ["./","assets/index-Btibt6d0.js","assets/WebApp-DvesmCGk.js","assets/jsx-runtime-QtymfJMM.js","assets/WebApp-DhHzJwGI.css","assets/inter-latin-wght-normal-mZ-sDnym.woff2","apple-touch-icon.png","favicon.svg","icon-192.png","icon-512.png","manifest.webmanifest"]
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(FILES)).then(() => self.skipWaiting()))
