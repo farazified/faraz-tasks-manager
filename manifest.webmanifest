@@ -1,6 +1,6 @@
 {
-  "name": "Focus",
-  "short_name": "Focus",
+  "name": "Faraz Tasks Manager",
+  "short_name": "Tasks",
   "description": "Everything you have to do, in one list.",
   "id": "./",
   "start_url": "./",
